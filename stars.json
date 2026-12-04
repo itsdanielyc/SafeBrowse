@@ -3,7 +3,7 @@
   "repository": "itsdanielyc/SafeBrowse",
   "repositoryCreatedAt": "2026-09-05T18:34:31Z",
   "trackingStartedAt": "2026-09-05T18:54:56.693Z",
-  "updatedAt": "2026-12-03T07:37:09.634Z",
+  "updatedAt": "2026-12-04T14:57:14.320Z",
   "samples": [
     {
       "date": "2026-09-05",
@@ -359,6 +359,10 @@
     },
     {
       "date": "2026-12-03",
+      "stars": 2
+    },
+    {
+      "date": "2026-12-04",
       "stars": 2
     }
   ]
